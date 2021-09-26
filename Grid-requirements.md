@@ -7,16 +7,16 @@ Grids in tabular-vis.js require the following features:
 5. Custom context menus - display option to display row or column on cell right click
 6. Row headers
 
-||Handsontable|React Data Grid|DevExtreme||||||||
-|-|-|-|-|-|-|-|-|-|-|-|
-|Move columns / rows|y|y|y||||||||
-|Event handling|y|y|?||||||||
-|Column filtering|y|y|y||||||||
-|Column sorting|y|y|y||||||||
-|Custom context menus|y|y|||||||||
-|Row headers|y|y|?||||||||
-|Row moving|y|y|y||||||||
-|License|MIT|free for non-commerical use|Limited to 30 day trial||||||||
+||Handsontable|React Data Grid|DevExtreme|
+|-|-|-|-|
+|Move columns / rows|y|y|y|
+|Event handling|y|y|?|
+|Column filtering|y|y|y|
+|Column sorting|y|y|y|
+|Custom context menus|y|y|
+|Row headers|y|y|?|
+|Row moving|y|y|y|
+|License|MIT|free for non-commerical use|Limited to 30 day trial|
 
 ## Handsontable
 https://handsontable.com/
